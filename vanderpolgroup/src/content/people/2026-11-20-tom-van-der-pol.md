@@ -2,7 +2,7 @@
 name: Tom van der Pol
 role: Assistant Professor & PI
 email: t.p.a.v.d.pol[@]tue.nl
-image: /images/Pol_Tom_CE&C_HD_AS_3574_LQ.jpg
+image: /images/Pol_Tom_CE&C_HD_PO_AS_3574_shortened.jpg
 order: 1
 ---
 Pushing the boundaries of functional materials requires understanding their underlying mechanisms. Yet, to measure is not to know. True understanding emerges from well-designed experiments combined with theoretical insights, often drawing on multiple disciplines.
