@@ -1,2 +1,7 @@
 import { defineConfig } from 'astro/config';
-export default defineConfig({ site: 'https://vanderpolgroup.nl', output: 'static' });
+import sitemap from '@astrojs/sitemap';
+export default defineConfig({
+  site: 'https://vanderpolgroup.nl',
+  output: 'static',
+  integrations: [sitemap()]
+});
