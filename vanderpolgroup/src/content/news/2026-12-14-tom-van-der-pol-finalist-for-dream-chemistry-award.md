@@ -13,3 +13,5 @@ The Dream Chemistry Award recognizes young chemists who dream of solving fundame
 Being selected as a finalist is considered a high distinction of the Dream Chemistry Award. In recognition of this achievement, Tom received prize money and a commemorative plaque.
 
 “It was an absolutely wonderful experience, superbly hosted. The philosophy and vision behind this award resonate deeply with my own view of science. We had inspiring discussions among finalists and organizers, encouraging us to think deeply and dream boldly about science.” - Tom van der Pol
+
+Link: [https://www.dreamchemistryaward.org/results](https://www.dreamchemistryaward.org/results)
